@@ -1,0 +1,69 @@
+{
+  "name": "@mzhub/portal-client",
+  "version": "0.1.0",
+  "description": "AI Agent's Eyes & Hands - Browser-side co-browsing for AI agents",
+  "type": "module",
+  "main": "./dist/portal-client.cjs",
+  "module": "./dist/portal-client.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/portal-client.js",
+      "require": "./dist/portal-client.cjs",
+      "types": "./dist/index.d.ts"
+    },
+    "./react": {
+      "import": "./dist/integrations/synapse.js",
+      "require": "./dist/integrations/synapse.cjs",
+      "types": "./dist/integrations/synapse.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "socket.io-client": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@xenova/transformers": {
+      "optional": true
+    },
+    "@mzhub/react": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/react": "^19.2.7",
+    "socket.io-client": "^4.7.2",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10",
+    "vite-plugin-dts": "^3.7.0",
+    "vitest": "^1.1.0"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "co-browsing",
+    "dom",
+    "socket",
+    "langchain",
+    "llm",
+    "portal"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mzhub-labs/portal-client.git"
+  }
+}
